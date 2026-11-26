@@ -1,0 +1,329 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #170d25;
+    color: #f5edff;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.topo {
+    background: linear-gradient(90deg, #241039, #49216b);
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 2px solid #a875d4;
+}
+
+.logo {
+    color: #e2c2ff;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: #e3bdff;
+    border-bottom: 2px solid #d8b66a;
+    padding-bottom: 5px;
+}
+
+
+/* =====================================
+   INÍCIO
+===================================== */
+
+.inicio {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 8%;
+
+    background:
+        radial-gradient(circle at 80% 20%, #8445b4 0%, transparent 35%),
+        radial-gradient(circle at 15% 80%, #542779 0%, transparent 35%),
+        linear-gradient(135deg, #170d25, #32164d);
+}
+
+.conteudo-inicio {
+    max-width: 900px;
+}
+
+.subtitulo {
+    color: #e5c77d;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.inicio h1 {
+    color: #e5c77d;
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.inicio h2 {
+    color: #e2c2ff;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.inicio p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   BOTÕES
+===================================== */
+
+.botoes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+button {
+    background: linear-gradient(135deg, #8247b4, #542779);
+    color: white;
+    border: 1px solid #d3a8f2;
+    padding: 15px 23px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e5c77d;
+    color: #241039;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px #00000055;
+}
+
+
+/* =====================================
+   SEÇÕES
+===================================== */
+
+.secao {
+    padding: 75px 10%;
+    text-align: justify;
+    background: #211331;
+}
+
+.secao:nth-of-type(even) {
+    background: #2d1943;
+}
+
+.secao-escura {
+    background: #170d25 !important;
+}
+
+.secao h2 {
+    color: #e5c77d;
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 35px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #74469a;
+}
+
+.secao h3 {
+    color: #d6a9f5;
+    font-size: 23px;
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+
+.secao p {
+    max-width: 1050px;
+    margin: 0 auto 22px;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #eee3f8;
+}
+
+
+/* =====================================
+   CARTÕES
+===================================== */
+
+.cartoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: linear-gradient(145deg, #492663, #2c1940);
+    border: 1px solid #8555aa;
+    border-radius: 18px;
+    padding: 28px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px #00000030;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #e5c77d;
+    box-shadow: 0 10px 25px #00000055;
+}
+
+.card h3 {
+    color: #e5c77d;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.icone {
+    font-size: 45px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+/* =====================================
+   FONTES E REFERÊNCIAS
+===================================== */
+
+.fontes {
+    max-width: 850px;
+    margin: 30px auto;
+    padding-left: 25px;
+    text-align: left;
+}
+
+.fontes li {
+    margin-bottom: 18px;
+    color: #eee3f8;
+}
+
+.fontes a {
+    color: #d6a9f5;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.fontes a:hover {
+    color: #e5c77d;
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+footer {
+    background: #100819;
+    border-top: 2px solid #74469a;
+    color: #d6a9f5;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   CELULARES E TABLETS
+===================================== */
+
+@media (max-width: 768px) {
+
+    .topo {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .inicio {
+        min-height: 550px;
+    }
+
+    .inicio h1 {
+        font-size: 35px;
+    }
+
+    .inicio h2 {
+        font-size: 21px;
+    }
+
+    .secao {
+        padding: 50px 7%;
+    }
+
+    .secao h2 {
+        font-size: 27px;
+    }
+
+    .secao h3 {
+        font-size: 20px;
+    }
+
+    .secao p {
+        font-size: 16px;
+    }
+
+    .botoes {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .botoes button {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+   
